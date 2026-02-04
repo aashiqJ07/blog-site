@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Register - BlogBOX</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/17be16b861.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-bars" id="toggle-btn"></i>
+        </div>
+        <ul class="nav_list">
+            <li><a href="index.html"><i class="fa-solid fa-house-chimney"></i><span class="links_name">Home</span></a></li>
+            <li><a href="Dashboard.html"><i class="fa-solid fa-table-columns"></i><span class="links_name">Dashboard</span></a></li>
+            <li><a href="blogs.html"><i class="fa-solid fa-blog"></i><span class="links_name">Blogs</span></a></li>
+            <li><a href="upload.html"><i class="fa-solid fa-marker"></i><span class="links_name">Upload</span></a></li>
+            <li><a href="register.html"><i class="fa-solid fa-circle-user"></i><span class="links_name">Register</span></a></li>
+            <li><a href="login.html"><i class="fa-solid fa-circle-user"></i><span class="links_name">Login</span></a></li>
+        </ul>
+    </div>
+
+    <div class="form-container">
+        <h2>Create Your BlogBOX Account</h2>
+        <form id="registerForm">
+            <input type="text" id="name" placeholder="Full Name" required />
+            <input type="email" id="email" placeholder="Email" required />
+            <input type="password" id="password" placeholder="Password" required />
+            <button type="submit">Register</button>
+            <p>Already have an account? <a href="login.html">Login here</a></p>
+        </form>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        const toggleBtn = document.getElementById("toggle-btn");
+        const sidebar = document.querySelector(".sidebar");
+
+        toggleBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("collapsed");
+        });
+    </script>
+    <script src="register.js"></script>
+</body>
+</html>

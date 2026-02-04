@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - BlogBOX</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/17be16b861.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&family=Playwrite+IT+Moderna:wght@100..400&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+</head>
+<body>
+        <div class="sidebar">
+        <div class="logo">
+
+            <i class="fa-solid fa-bars" id="toggle-btn"></i>
+        </div>  
+
+        <ul class="nav_list">
+            <li><a href="index.html"><i class="fa-solid fa-house-chimney"></i><span class="links_name">Home</span></a></li>
+            <li>
+                <a href="Dashboard.html">
+                    <i class="fa-solid fa-table-columns"></i>
+                    <span class="links_name">Dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a href="blogs.html">
+                    <i class="fa-solid fa-blog"></i>
+                    <span class="links_name">Blogs</span>
+                </a>
+            </li>
+            <li>
+                <a href="upload.html">
+                    <i class="fa-solid fa-marker"></i>
+                    <span class="links_name">Upload</span>
+                </a>
+            </li>
+            <li>
+                <a href="register.html">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <span class="links_name">Register</span>
+                </a>
+            </li>
+            <li>
+                <a href="login.html">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <span class="links_name">Login</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        const toggleBtn = document.getElementById("toggle-btn");
+        const sidebar = document.querySelector(".sidebar");
+
+        toggleBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("collapsed");
+        });
+    </script>
+    <div class="main-content">
+  <div class="blog-container">
+
+    <div class="blog-card">
+      <img src="https://wallpapercave.com/wp/wp12520815.jpg" alt="Tech Blog">
+      <div class="blog-content">
+        <h3>The Future of AI</h3>
+        <p>Artificial Intelligence is transforming industries from healthcare to entertainment. Here’s what to expect in the next decade of tech evolution...</p>
+        <span class="blog-date">Date: 2025-06-09</span>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://wallpaperbat.com/img/16099-himalayas-desktop-wallpaper-top-free-himalayas-desktop.jpg" alt="Travel Blog">
+      <div class="blog-content">
+        <h3>Exploring the Hidden Gems of the Himalayas</h3>
+        <p>From untouched valleys to ancient monasteries, this travel story brings you closer to nature’s untouched beauty...</p>
+        <span class="blog-date">Date: 2025-06-01</span>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://wallpaperaccess.com/full/438099.jpg" alt="Food Blog">
+      <div class="blog-content">
+        <h3>The Rise of Plant-Based Cuisine</h3>
+        <p>Discover how vegetarian and vegan dishes are not only healthier but also winning the hearts of foodies across the globe...</p>
+        <span class="blog-date">Date: 2025-05-28</span>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://wallpaperbat.com/img/873547-useful-websites-every-front-end.png" alt="Coding Blog">
+      <div class="blog-content">
+        <h3>10 Must-Know JavaScript Tricks</h3>
+        <p>Boost your front-end development skills with these powerful and lesser-known JavaScript tricks used by pros...</p>
+        <span class="blog-date">Date: 2025-05-21</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Upload Blog - BlogBOX</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://kit.fontawesome.com/17be16b861.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="logo">
+      <i class="fa-solid fa-bars" id="toggle-btn"></i>
+    </div>
+    <ul class="nav_list">
+      <li><a href="index.html"><i class="fa-solid fa-house-chimney"></i><span class="links_name">Home</span></a></li>
+      <li><a href="Dashboard.html"><i class="fa-solid fa-table-columns"></i><span class="links_name">Dashboard</span></a></li>
+      <li><a href="blogs.html"><i class="fa-solid fa-blog"></i><span class="links_name">Blogs</span></a></li>
+      <li><a href="upload.html"><i class="fa-solid fa-marker"></i><span class="links_name">Upload</span></a></li>
+      <li><a href="register.html"><i class="fa-solid fa-circle-user"></i><span class="links_name">Register</span></a></li>
+      <li><a href="login.html"><i class="fa-solid fa-circle-user"></i><span class="links_name">Login</span></a></li>
+    </ul>
+  </div>
+
+  <!-- Upload Blog Form -->
+  <div class="main-content">
+    <div class="upload-container">
+      <h2>Submit Your Blog</h2>
+      <form id="uploadForm">
+        <input type="text" id="blogTitle" placeholder="Blog Title" required />
+        <textarea id="blogContent" placeholder="Write your blog content..." required></textarea>
+        <input type="date" id="blogDate" required />
+        <input type="file" id="blogImage" accept="image/*" required />
+        <button type="submit">Upload Blog</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="upload.js"></script>
+  <script>
+    // Sidebar toggle
+    const toggleBtn = document.getElementById("toggle-btn");
+    const sidebar = document.querySelector(".sidebar");
+    toggleBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("collapsed");
+    });
+  </script>
+</body>
+</html>
